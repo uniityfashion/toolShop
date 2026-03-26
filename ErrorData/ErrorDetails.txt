@@ -1,0 +1,9 @@
+﻿13-03-2026 18:26:00The CSV file format for C:\Users\Testing\Documents\UiPath\ToolsAuto\TestData\ToolShopDD_Data.xlsx is invalid. Line 6 contains more values than the header line.
+13-03-2026 18:32:51The given key '0' was not present in the dictionary.
+13-03-2026 18:33:53The CSV file format for C:\Users\Testing\Documents\UiPath\ToolsAuto\TestData\ToolShopDD_Data.xlsx is invalid. Line 6 contains more values than the header line.
+13-03-2026 18:35:24Extension 'csv' is not supported. Supported extensions are '.xlsx', '.xlsm', '.xltx' and '.xltm'.
+13-03-2026 18:35:24Extension 'csv' is not supported. Supported extensions are '.xlsx', '.xlsm', '.xltx' and '.xltm'.
+13-03-2026 18:35:24Extension 'csv' is not supported. Supported extensions are '.xlsx', '.xlsm', '.xltx' and '.xltm'.
+13-03-2026 18:35:24Extension 'csv' is not supported. Supported extensions are '.xlsx', '.xlsm', '.xltx' and '.xltm'.
+13-03-2026 18:35:24Extension 'csv' is not supported. Supported extensions are '.xlsx', '.xlsm', '.xltx' and '.xltm'.
+13-03-2026 18:35:24Extension 'csv' is not supported. Supported extensions are '.xlsx', '.xlsm', '.xltx' and '.xltm'.

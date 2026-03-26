@@ -1,0 +1,259 @@
+{
+  "name": "ToolsAuto",
+  "projectId": "5d70931e-ad82-4db0-a0e1-1892e1bd161e",
+  "description": "Test Automation Project",
+  "main": "Main.xaml",
+  "dependencies": {
+    "CustomTestReporter": "[1.0.6]",
+    "ToolsShopReusables": "[1.0.21]",
+    "UiPath.GSuite.Activities": "[3.7.10]",
+    "UiPath.System.Activities": "[25.12.0-preview]",
+    "UiPath.Testing.Activities": "[25.10.0]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.185.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Tests",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "4e93daee-5fc5-4bc8-9a90-27ab1d1808c3",
+        "testCaseType": "TestCase",
+        "fileName": "TestCase.xaml"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "bfd4bbd4-906f-44c1-9ab0-8ed093b2e1d9",
+        "testCaseType": "TestCase",
+        "fileName": "TestTemplate.xaml"
+      },
+      {
+        "templateType": "TestCase",
+        "fileName": ".templates\\TestTemplateTool.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "d1233f17-72aa-47a7-866d-e53b478f02ca",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC01-SignIn+Check.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "a6a7644b-de62-4f84-8d33-6517c8df0d61",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC02-Signin.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "a2789e95-e813-4ee3-b150-f08ff296b209",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC03-LangChange.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "bc617fd8-a685-48bf-b1e0-8476992e4199",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC04-LoginSearch.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "3be9c9a8-f091-4e68-af35-92b5c49b1700",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC05-LoginFilter.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "4fa7c8d6-1c87-4833-b147-a576589fe4f1",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC06-Login+filter+search.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "57879888-b028-4d90-91c5-1843cebabc23",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC07-Login+filter+search+selectItem.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "a6750998-c313-405a-b881-e8efb77932de",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC08-Filter+search+select+addToCart.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "e1868f7a-bda9-4512-9822-0d9d672bde1d",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC09-Checkout.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "29741d99-fd1e-4d50-889f-3b4c9165392c",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC10-CheckOut+billing.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "db8cd87d-7fe6-425b-b472-d447ebe4978a",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC11-Checkout+billoing+payment.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "e102fb47-4665-4d86-ad90-049052c93b47",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC12-SignUp.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "49276532-afcf-433b-8f2d-371d07184d0a",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC13-ContactForm.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "36dd7d33-0dd6-4e8c-ad7d-14a641ca6c2f",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC14-ContactForm+chatBot.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "a2ef66ff-0914-4284-ac67-210ad002ce41",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC15-Chatbot.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "6578e50d-7cf0-4d5b-a0b9-5281ed6b07a0",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC16-Signout.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "ebe88e40-5408-484f-b947-1c64f9f5c5b2",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC17-Signup+signin+signout.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "20cf3fe1-862b-486c-9106-b5fba2fb8323",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC18-signin+search+signout.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "7088b654-b62b-4b47-b61d-33b2c3b591eb",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC19-Signin+langchange+search.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "af64ddbc-a468-48f9-b0e4-b279e397d2bd",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC20-Lang+Search+select.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "afb08dfc-cb91-48e4-bf69-e95e80a70380",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC21-signin-invalid.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "75996636-b7bf-4c0d-bc48-15a2790af6a6",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC22-MultipleAddToCart.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "ec5b6e53-bbec-4002-be2f-ca058356d0ae",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC23-DDlogin.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "58fde274-93c5-4318-ba65-8b30cf549333",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC24-End2End.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "172c2427-240b-4623-a23d-b28c0b454444",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC25-End2End+contact+chatBot.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "e530c77e-7424-48dd-9273-71daffa004ec",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC26-Add+removeItem.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "5bd05ec7-2d2d-4e4b-8a2d-e18ab9e7b25e",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TC27-MultiBrowserLang.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}
